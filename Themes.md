@@ -5,7 +5,6 @@ Open **Settings → Theme Settings → Theme Library** to import, preview and ap
 ## Supported formats
 
 - **Native OpenXMB packs**: a `.zip` or folder with `theme.json` at its root. One enclosing folder is also accepted.
-- **MaXMB** custom theme ZIPs, background/overlay playlists, icon sets and sound-effect sets.
 - **PS3 `.p3t`** themes: static backgrounds, GIM images, sound effects and a subset of RAF scenes. Unsupported scene features show up in the library's diagnostics. OpenXMB doesn't try to guess them.
 
 Imported originals are never modified. You can choose which parts to apply (background, icons, sounds, colours), save presets, capture your current look as a custom theme, export it as a ZIP, and undo everything with **Restore Original Appearance**.
@@ -43,7 +42,7 @@ To import several packs at once, copy them into the profile's theme inbox and ch
 }
 ```
 
-- Paths are relative to the pack. MaXMB `file:` paths also work.
+- Paths are relative to the pack.
 - `frames` loop the background using their durations. A video path plays as a background video.
 - `layers` use normalised screen coordinates. `width`, `height` and `opacity` default to 1. Keyframes interpolate linearly, and `duration` sets the loop length. `show_start` and `show_end` limit when a layer is visible within the loop.
 - Icon sets can include `Music Player`, `Video Player` and `Photo Viewer` subfolders.

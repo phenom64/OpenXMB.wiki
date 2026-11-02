@@ -28,7 +28,7 @@ Current version: **0.3.0 Beta 3**. See the [release notes](https://github.com/ph
 - Music player with playlists, queueing, shuffle/repeat and the Wave and Flow visualisers.
 - FFmpeg video player with GPU YUV conversion, audio and text subtitle selection, speed control and frame stepping.
 - Photo viewer, text viewer, and a PDF/CBZ/CBT document viewer.
-- Theme import for native ZIP packs, MaXMB packs and a subset of PS3 `.p3t` themes.
+- Theme import for native ZIP packs and a subset of PS3 `.p3t` themes.
 - Optional embedded browser (WebKitGTK on Linux/X11, WebView2 on Windows), libretro emulation host and optical-disc playback.
 - Twelve UI languages with live switching.
 
